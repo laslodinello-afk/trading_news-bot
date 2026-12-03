@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T09:44:33.679999+00:00",
+  "fetched_at": "2026-12-03T14:07:04.686584+00:00",
   "events": [
     {
       "title": "OPEC-JMMC Meetings",
@@ -690,14 +690,6 @@
       "previous": "2.5%"
     },
     {
-      "title": "French 10-y Bond Auction",
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "title": "Challenger Job Cuts y/y",
       "country": "USD",
       "date": "2026-12-03T05:30:00-05:00",
@@ -750,7 +742,7 @@
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B"
     },
     {
