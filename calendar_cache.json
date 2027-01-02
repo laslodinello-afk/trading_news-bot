@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T22:59:23.271671+00:00",
+  "fetched_at": "2027-01-02T04:00:53.547987+00:00",
   "events": [
     {
       "title": "Bank Holiday",
@@ -302,6 +302,14 @@
       "country": "USD",
       "date": "2027-01-01T08:00:00-05:00",
       "impact": "Holiday",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2027-01-02T09:00:00-05:00",
+      "impact": "Medium",
       "forecast": "",
       "previous": ""
     }
